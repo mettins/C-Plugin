@@ -17,7 +17,7 @@ SUBMENUS: Final[dict[str, dict[str, object]]] = {
             ("Select Godot Project Folder", "select_godot_project.py"),
         ],
     },
-    "2": {
+    "2": {                                                                                          
         "title": "Plugin Configuration & Assets",
         "items": [
             ("Rename Plugin", "renaming.py"),
